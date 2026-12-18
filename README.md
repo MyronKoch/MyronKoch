@@ -53,7 +53,7 @@ Full lecture portfolio: [academic-lectures](https://github.com/MyronKoch/academi
 - **[PrimeAgentOrchestrator: Memory-Primed Agent Spawning for Personal AI Infrastructure](https://arxiv.org/abs/2608.20342)** (2026) - Spawns coding agents pre-loaded with memories from PostgreSQL + semantic search. 15-task precision study, four months of production deployment. **[arXiv:2608.20342](https://arxiv.org/abs/2608.20342)** (cs.AI, cross-listed cs.MA) · DOI: [10.5281/zenodo.20735389](https://doi.org/10.5281/zenodo.20735389) · [data](https://huggingface.co/datasets/myronkoch/prime-agent-orchestrator)
 - **[The Placeholder That Became Production: A Postmortem of Extractive Memory Under Continuous Multi-Agent Ingestion](https://doi.org/10.5281/zenodo.20735397)** (2026) - Production postmortem of the Reminisce memory system; noise ratio 0% → 77.2%, total-cost-of-retirement analysis. DOI: [10.5281/zenodo.20735397](https://doi.org/10.5281/zenodo.20735397) · [data](https://huggingface.co/datasets/myronkoch/reminisce-production-postmortem)
 - **[Reminisce: A Cognitive Science-Inspired Memory Architecture for AI Agents](https://doi.org/10.5281/zenodo.20088749)** (2026) - Three-tier cognitive memory with salience scoring. 49.4-55.8% accuracy and ~81% precision on LongMemEvalS (98.3% peak on direct single-session recall). DOI: [10.5281/zenodo.20088749](https://doi.org/10.5281/zenodo.20088749) · [data](https://huggingface.co/datasets/myronkoch/reminisce-longmemeval-results)
-- **[DeadGraph: A Rights-Aware MCP Knowledge Base for Cultural Heritage Audio Collections](https://huggingface.co/datasets/myronkoch/deadgraph/blob/main/paper.pdf)** (2026) - 13 MCP tools, 200-question benchmark, +60.1 point accuracy gain over raw LLM. Preprint on Hugging Face (Zenodo DOI coming).
+- **[DeadGraph: A Rights-Aware MCP Knowledge Base for Cultural Heritage Audio Collections](https://doi.org/10.5281/zenodo.25365051)** (2026, Zenodo DOI) - 13 MCP tools; 79.0-84.2% accuracy vs 11.2% for the same model without tools, scored by two independent judges.
 
 ---
 
@@ -63,7 +63,7 @@ Full lecture portfolio: [academic-lectures](https://github.com/MyronKoch/academi
 |---------|-----------|
 | [**Push to Transcribe**](https://pushtotranscribe.com) | Voice-to-text for macOS and Windows. Hold a key, speak, release - text appears. Whisper-powered, fully local. One-time purchase. |
 | [**markdossier**](https://markdossier.com) | WYSIWYG markdown editor for macOS and Windows. Renders Claude Code and Codex sessions as conversations. Hot-reload, Quick Look, annotations. One-time purchase. |
-| [**DeadGraph**](https://deadgraph.com) | AI research assistant for the Grateful Dead's live history. 2,336 shows, 13 MCP tools, rights-aware pipeline. |
+| [**DeadGraph**](https://deadgraph.com) | AI research assistant for the Grateful Dead's live history. 2,250+ shows, 13 MCP tools, rights-aware pipeline. |
 
 ---
 
